@@ -75,16 +75,11 @@ numbered script can also be run independently from the repository root.
 
 ## Citation
 
-Use the citation generated from `CITATION.cff`. After creating the archival
-release, add the version-specific Zenodo DOI to this README and to the manuscript's
-Data and Code Availability statement.
-
-Suggested statement:
+Seitz, C., Scordo, F., Suenaga, E., Bess, Z., Carlson, E., Senft, K., & Chandra, S. (2026). Beyond vertical migration: seasonal, spatial, and diel heterogeneity of zooplankton communities in a deep oligotrophic lake (Version v1.0.1) [Computer software]. Zenodo. https://doi.org/10.5281/zenodo.24950683
 
 > Data and R code supporting this study are available in the project's GitHub
 > repository. The exact release used for the publication is archived in Zenodo
-> at DOI: [add version-specific DOI].
-
+> at DOI: [[(https://doi.org/10.5281/zenodo.24950683)]]
 ## Licenses
 
 - R code and software-related files: MIT License.

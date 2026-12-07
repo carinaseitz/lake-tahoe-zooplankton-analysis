@@ -1,0 +1,816 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg
+   xmlns:dc="http://purl.org/dc/elements/1.1/"
+   xmlns:cc="http://creativecommons.org/ns#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:svg="http://www.w3.org/2000/svg"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   width="210mm"
+   height="297mm"
+   viewBox="0 0 210 297"
+   version="1.1"
+   id="svg25025"
+   inkscape:version="1.0.1 (3bc2e813f5, 2020-09-07)"
+   sodipodi:docname="Fig 7.svg">
+  <defs
+     id="defs25019">
+    <clipPath
+       clipPathUnits="userSpaceOnUse"
+       id="clipPath25620">
+      <path
+         d="M 35.98,31.91 H 570.52 V 426.52 H 35.98 Z"
+         id="path25618" />
+    </clipPath>
+  </defs>
+  <sodipodi:namedview
+     id="base"
+     pagecolor="#ffffff"
+     bordercolor="#666666"
+     borderopacity="1.0"
+     inkscape:pageopacity="0.0"
+     inkscape:pageshadow="2"
+     inkscape:zoom="0.98994949"
+     inkscape:cx="885.70062"
+     inkscape:cy="362.06094"
+     inkscape:document-units="mm"
+     inkscape:current-layer="layer1"
+     inkscape:document-rotation="0"
+     showgrid="false"
+     inkscape:window-width="2880"
+     inkscape:window-height="1514"
+     inkscape:window-x="-11"
+     inkscape:window-y="-11"
+     inkscape:window-maximized="1" />
+  <metadata
+     id="metadata25022">
+    <rdf:RDF>
+      <cc:Work
+         rdf:about="">
+        <dc:format>image/svg+xml</dc:format>
+        <dc:type
+           rdf:resource="http://purl.org/dc/dcmitype/StillImage" />
+        <dc:title></dc:title>
+      </cc:Work>
+    </rdf:RDF>
+  </metadata>
+  <g
+     inkscape:label="Layer 1"
+     inkscape:groupmode="layer"
+     id="layer1">
+    <g
+       id="g25598"
+       transform="matrix(0.35277777,0,0,-0.35277777,1.9654785,155.57499)"
+       inkscape:export-xdpi="300"
+       inkscape:export-ydpi="300">
+      <path
+         d="M 0,0 H 576 V 432 H 0 Z"
+         style="fill:#ffffff;fill-opacity:1;fill-rule:nonzero;stroke:none"
+         id="path25600" />
+    </g>
+    <g
+       id="g25602"
+       transform="matrix(0.35277777,0,0,-0.35277777,1.9654785,155.57499)" />
+    <g
+       id="g25604"
+       transform="matrix(0.35277777,0,0,-0.35277777,1.9654785,155.57499)" />
+    <g
+       id="g25606"
+       transform="matrix(0.35277777,0,0,-0.35277777,1.9654785,155.57499)"
+       inkscape:export-xdpi="300"
+       inkscape:export-ydpi="300">
+      <path
+         d="M 0,0 H 576 V 432 H 0 Z"
+         style="fill:#ffffff;fill-opacity:1;fill-rule:nonzero;stroke:#ffffff;stroke-width:1.07;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+         id="path25608" />
+    </g>
+    <g
+       id="g25610"
+       transform="matrix(0.35277777,0,0,-0.35277777,1.9654785,155.57499)" />
+    <g
+       id="g25612"
+       transform="matrix(0.35277777,0,0,-0.35277777,1.9654785,155.57499)" />
+    <path
+       d="M 18.934735,148.05962 H 207.50856 V 8.8499889 H 18.934735 Z"
+       style="fill:#ffffff;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:0.352778"
+       id="path25622"
+       inkscape:export-xdpi="300"
+       inkscape:export-ydpi="300" />
+    <path
+       d="m 67.060033,104.08355 c 0,-0.44098 0.359833,-0.80081 0.800805,-0.80081 0.440972,0 0.804333,0.35983 0.804333,0.80081 0,0.44097 -0.363361,0.80433 -0.804333,0.80433 -0.440972,0 -0.800805,-0.36336 -0.800805,-0.80433"
+       style="fill:#000000;fill-opacity:0.549;fill-rule:nonzero;stroke:#000000;stroke-width:0.250472;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:0.549"
+       id="path25624"
+       inkscape:export-xdpi="300"
+       inkscape:export-ydpi="300" />
+    <path
+       d="m 96.626338,101.29307 c 0,-0.44097 0.359833,-0.8008 0.800805,-0.8008 0.440972,0 0.804333,0.35983 0.804333,0.8008 0,0.44098 -0.363361,0.80434 -0.804333,0.80434 -0.440972,0 -0.800805,-0.36336 -0.800805,-0.80434"
+       style="fill:#000000;fill-opacity:0.549;fill-rule:nonzero;stroke:#000000;stroke-width:0.250472;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:0.549"
+       id="path25626"
+       inkscape:export-xdpi="300"
+       inkscape:export-ydpi="300" />
+    <path
+       d="m 98.820615,105.60402 c 0,-0.44097 0.359834,-0.80081 0.800806,-0.80081 0.444499,0 0.804329,0.35984 0.804329,0.80081 0,0.4445 -0.35983,0.80433 -0.804329,0.80433 -0.440972,0 -0.800806,-0.35983 -0.800806,-0.80433"
+       style="fill:#000000;fill-opacity:0.549;fill-rule:nonzero;stroke:#000000;stroke-width:0.250472;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:0.549"
+       id="path25628"
+       inkscape:export-xdpi="300"
+       inkscape:export-ydpi="300" />
+    <path
+       d="m 193.85895,97.758241 c 0,-0.440972 0.35983,-0.804333 0.8008,-0.804333 0.44097,0 0.80434,0.363361 0.80434,0.804333 0,0.440972 -0.36337,0.800806 -0.80434,0.800806 -0.44097,0 -0.8008,-0.359834 -0.8008,-0.800806"
+       style="fill:#000000;fill-opacity:0.549;fill-rule:nonzero;stroke:#000000;stroke-width:0.250472;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:0.549"
+       id="path25630"
+       inkscape:export-xdpi="300"
+       inkscape:export-ydpi="300" />
+    <path
+       d="m 94.611976,101.26485 c 0,-0.44097 0.363362,-0.8008 0.804334,-0.8008 0.440972,0 0.800805,0.35983 0.800805,0.8008 0,0.44097 -0.359833,0.80434 -0.800805,0.80434 -0.440972,0 -0.804334,-0.36337 -0.804334,-0.80434"
+       style="fill:#000000;fill-opacity:0.549;fill-rule:nonzero;stroke:#000000;stroke-width:0.250472;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:0.549"
+       id="path25632"
+       inkscape:export-xdpi="300"
+       inkscape:export-ydpi="300" />
+    <path
+       d="m 89.038088,62.07477 c 0,-0.440972 0.359833,-0.800806 0.800805,-0.800806 0.440972,0 0.804334,0.359834 0.804334,0.800806 0,0.440972 -0.363362,0.804333 -0.804334,0.804333 -0.440972,0 -0.800805,-0.363361 -0.800805,-0.804333"
+       style="fill:#000000;fill-opacity:0.549;fill-rule:nonzero;stroke:#000000;stroke-width:0.250472;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:0.549"
+       id="path25634"
+       inkscape:export-xdpi="300"
+       inkscape:export-ydpi="300" />
+    <path
+       d="m 37.652478,91.069575 c 0,-0.440972 0.359833,-0.800806 0.800805,-0.800806 0.440972,0 0.804334,0.359834 0.804334,0.800806 0,0.4445 -0.363362,0.804333 -0.804334,0.804333 -0.440972,0 -0.800805,-0.359833 -0.800805,-0.804333"
+       style="fill:#000000;fill-opacity:0.549;fill-rule:nonzero;stroke:#000000;stroke-width:0.250472;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:0.549"
+       id="path25636"
+       inkscape:export-xdpi="300"
+       inkscape:export-ydpi="300" />
+    <path
+       d="m 91.553393,101.66702 c 0,-0.44097 0.359834,-0.80081 0.800806,-0.80081 0.4445,0 0.804333,0.35984 0.804333,0.80081 0,0.44097 -0.359833,0.80433 -0.804333,0.80433 -0.440972,0 -0.800806,-0.36336 -0.800806,-0.80433"
+       style="fill:#000000;fill-opacity:0.549;fill-rule:nonzero;stroke:#000000;stroke-width:0.250472;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:0.549"
+       id="path25638"
+       inkscape:export-xdpi="300"
+       inkscape:export-ydpi="300" />
+    <path
+       d="m 80.546727,137.98902 c 0,-0.44097 0.363361,-0.80081 0.804333,-0.80081 0.440972,0 0.800806,0.35984 0.800806,0.80081 0,0.44097 -0.359834,0.80433 -0.800806,0.80433 -0.440972,0 -0.804333,-0.36336 -0.804333,-0.80433"
+       style="fill:#000000;fill-opacity:0.549;fill-rule:nonzero;stroke:#000000;stroke-width:0.250472;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:0.549"
+       id="path25640"
+       inkscape:export-xdpi="300"
+       inkscape:export-ydpi="300" />
+    <path
+       d="m 99.847199,102.62657 c 0,-0.44097 0.359831,-0.80433 0.800801,-0.80433 0.44098,0 0.80434,0.36336 0.80434,0.80433 0,0.44098 -0.36336,0.80081 -0.80434,0.80081 -0.44097,0 -0.800801,-0.35983 -0.800801,-0.80081"
+       style="fill:#000000;fill-opacity:0.549;fill-rule:nonzero;stroke:#000000;stroke-width:0.250472;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:0.549"
+       id="path25642"
+       inkscape:export-xdpi="300"
+       inkscape:export-ydpi="300" />
+    <path
+       d="m 98.312615,105.54052 c 0,-0.44097 0.363361,-0.80081 0.804334,-0.80081 0.440972,0 0.800805,0.35984 0.800805,0.80081 0,0.44097 -0.359833,0.80433 -0.800805,0.80433 -0.440973,0 -0.804334,-0.36336 -0.804334,-0.80433"
+       style="fill:#000000;fill-opacity:0.549;fill-rule:nonzero;stroke:#000000;stroke-width:0.250472;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:0.549"
+       id="path25644"
+       inkscape:export-xdpi="300"
+       inkscape:export-ydpi="300" />
+    <path
+       d="m 101.99562,118.79438 c 0,-0.4445 0.35983,-0.80433 0.8008,-0.80433 0.44097,0 0.80433,0.35983 0.80433,0.80433 0,0.44097 -0.36336,0.80081 -0.80433,0.80081 -0.44097,0 -0.8008,-0.35984 -0.8008,-0.80081"
+       style="fill:#000000;fill-opacity:0.549;fill-rule:nonzero;stroke:#000000;stroke-width:0.250472;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:0.549"
+       id="path25646"
+       inkscape:export-xdpi="300"
+       inkscape:export-ydpi="300" />
+    <path
+       d="m 99.014643,103.1381 c 0,-0.44097 0.359833,-0.80433 0.800806,-0.80433 0.440971,0 0.804331,0.36336 0.804331,0.80433 0,0.44097 -0.36336,0.80081 -0.804331,0.80081 -0.440973,0 -0.800806,-0.35984 -0.800806,-0.80081"
+       style="fill:#000000;fill-opacity:0.549;fill-rule:nonzero;stroke:#000000;stroke-width:0.250472;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:0.549"
+       id="path25648"
+       inkscape:export-xdpi="300"
+       inkscape:export-ydpi="300" />
+    <path
+       d="M 103.22681,96.244825 97.981004,100.8133"
+       style="fill:none;stroke:#bfbfbf;stroke-width:0.225778;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:0.902"
+       id="path25650"
+       inkscape:export-xdpi="300"
+       inkscape:export-ydpi="300" />
+    <path
+       d="m 100.52453,113.1711 -0.825498,-6.93561"
+       style="fill:none;stroke:#bfbfbf;stroke-width:0.225778;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:0.902"
+       id="path25652"
+       inkscape:export-xdpi="300"
+       inkscape:export-ydpi="300" />
+    <path
+       d="m 91.19356,100.32999 3.400778,0.75495"
+       style="fill:none;stroke:#bfbfbf;stroke-width:0.225778;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:0.902"
+       id="path25654"
+       inkscape:export-xdpi="300"
+       inkscape:export-ydpi="300" />
+    <path
+       d="m 86.87556,106.57416 4.935361,-4.42031"
+       style="fill:none;stroke:#bfbfbf;stroke-width:0.225778;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:0.902"
+       id="path25656"
+       inkscape:export-xdpi="300"
+       inkscape:export-ydpi="300" />
+    <path
+       d="m 96.43231,115.53119 2.518833,-9.36978"
+       style="fill:none;stroke:#bfbfbf;stroke-width:0.225778;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:0.902"
+       id="path25658"
+       inkscape:export-xdpi="300"
+       inkscape:export-ydpi="300" />
+    <path
+       d="M 97.501226,101.24369 23.230922,92.963991"
+       style="fill:none;stroke:#404040;stroke-width:0.525639;stroke-linecap:butt;stroke-linejoin:round;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+       id="path25712"
+       inkscape:export-xdpi="300"
+       inkscape:export-ydpi="300" />
+    <path
+       d="m 25.245284,92.082047 -2.014362,0.881944 1.770945,1.305278"
+       style="fill:none;stroke:#404040;stroke-width:0.525639;stroke-linecap:butt;stroke-linejoin:round;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+       id="path25714"
+       inkscape:export-xdpi="300"
+       inkscape:export-ydpi="300" />
+    <path
+       d="M 97.501226,101.24369 110.65984,11.437049"
+       style="fill:none;stroke:#404040;stroke-width:0.525639;stroke-linecap:butt;stroke-linejoin:round;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+       id="path25716"
+       inkscape:export-xdpi="300"
+       inkscape:export-ydpi="300" />
+    <path
+       d="m 111.47123,13.479632 -0.81139,-2.042583 -1.36525,1.725083"
+       style="fill:none;stroke:#404040;stroke-width:0.525639;stroke-linecap:butt;stroke-linejoin:round;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+       id="path25718"
+       inkscape:export-xdpi="300"
+       inkscape:export-ydpi="300" />
+    <path
+       d="M 97.501226,101.24369 141.93711,58.20127"
+       style="fill:none;stroke:#404040;stroke-width:0.525639;stroke-linecap:butt;stroke-linejoin:round;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+       id="path25720"
+       inkscape:export-xdpi="300"
+       inkscape:export-ydpi="300" />
+    <path
+       d="m 141.33386,60.314409 0.60325,-2.113139 -2.1343,0.536222"
+       style="fill:none;stroke:#404040;stroke-width:0.525639;stroke-linecap:butt;stroke-linejoin:round;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+       id="path25722"
+       inkscape:export-xdpi="300"
+       inkscape:export-ydpi="300" />
+    <text
+       style="font-variant:normal;font-weight:bold;font-size:8.11389px;font-family:Helvetica;-inkscape-font-specification:'Helvetica, Bold';writing-mode:lr-tb;fill:#1a1a1a;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:0.352778;font-style:normal;font-stretch:normal;font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;"
+       id="text25730"
+       x="107.18812"
+       y="10.318293"
+       inkscape:export-xdpi="300"
+       inkscape:export-ydpi="300"><tspan
+         sodipodi:role="line"
+         id="tspan26430">Dissolved Oxygen</tspan></text>
+    <text
+       style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:8.11389px;font-family:Helvetica;-inkscape-font-specification:'Helvetica, Bold';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;writing-mode:lr-tb;fill:#1a1a1a;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:0.352778"
+       id="text25734"
+       x="138.50459"
+       y="56.324493"
+       inkscape:export-xdpi="300"
+       inkscape:export-ydpi="300"><tspan
+         sodipodi:role="line"
+         id="tspan26432"
+         x="138.50459"
+         y="56.324493">Chlorophyll <tspan
+   style="font-style:italic;font-variant:normal;font-weight:normal;font-stretch:normal;font-family:Helvetica;-inkscape-font-specification:'Helvetica Italic'"
+   id="tspan26434">a</tspan></tspan></text>
+    <path
+       d="M 14.658423,101.24369 H 203.23225"
+       style="fill:none;stroke:#d9d9d9;stroke-width:0.299861;stroke-linecap:butt;stroke-linejoin:round;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+       id="path25736"
+       inkscape:export-xdpi="300"
+       inkscape:export-ydpi="300" />
+    <path
+       d="M 97.501226,144.31785 V 5.1082155"
+       style="fill:none;stroke:#d9d9d9;stroke-width:0.299861;stroke-linecap:butt;stroke-linejoin:round;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+       id="path25738"
+       inkscape:export-xdpi="300"
+       inkscape:export-ydpi="300" />
+    <g
+       id="g25740"
+       transform="matrix(0.35277777,0,0,-0.35277777,1.9654785,155.57499)" />
+    <g
+       id="g25742"
+       transform="matrix(0.35277777,0,0,-0.35277777,1.9654785,155.57499)" />
+    <g
+       id="g25744"
+       transform="matrix(0.35277777,0,0,-0.35277777,1.9654785,155.57499)" />
+    <g
+       id="g25746"
+       transform="matrix(0.35277777,0,0,-0.35277777,1.9654785,155.57499)" />
+    <g
+       id="g25748"
+       transform="matrix(0.35277777,0,0,-0.35277777,1.9654785,155.57499)" />
+    <g
+       id="g25750"
+       transform="matrix(0.35277777,0,0,-0.35277777,1.9654785,155.57499)" />
+    <g
+       id="g25752"
+       transform="matrix(0.35277777,0,0,-0.35277777,1.9654785,155.57499)" />
+    <g
+       id="g25754"
+       transform="matrix(0.35277777,0,0,-0.35277777,1.9654785,155.57499)" />
+    <g
+       id="g25756"
+       transform="matrix(0.35277777,0,0,-0.35277777,1.9654785,155.57499)" />
+    <g
+       id="g25758"
+       transform="matrix(0.35277777,0,0,-0.35277777,1.9654785,155.57499)" />
+    <g
+       id="g25760"
+       transform="matrix(0.35277777,0,0,-0.35277777,1.9654785,155.57499)" />
+    <g
+       id="g25762"
+       transform="matrix(0.35277777,0,0,-0.35277777,1.9654785,155.57499)" />
+    <g
+       id="g25764"
+       transform="matrix(0.35277777,0,0,-0.35277777,1.9654785,155.57499)"
+       inkscape:export-xdpi="300"
+       inkscape:export-ydpi="300">
+      <path
+         d="M 35.98,31.91 V 426.52"
+         style="fill:none;stroke:#000000;stroke-width:1.07;stroke-linecap:square;stroke-linejoin:round;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+         id="path25766" />
+    </g>
+    <g
+       id="g25768"
+       transform="matrix(0.35277777,0,0,-0.35277777,1.9654785,155.57499)"
+       inkscape:export-xdpi="300"
+       inkscape:export-ydpi="300">
+      <text
+         transform="matrix(1,0,0,-1,18.54,150.78)"
+         style="font-variant:normal;font-weight:normal;font-size:9px;font-family:Helvetica;-inkscape-font-specification:Helvetica;writing-mode:lr-tb;fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:none"
+         id="text25772"><tspan
+           x="0 5.0040002 7.506"
+           y="0"
+           sodipodi:role="line"
+           id="tspan25770"
+           style="font-size:12px">0.0</tspan></text>
+      <text
+         transform="matrix(1,0,0,-1,18.54,297.49)"
+         style="font-variant:normal;font-weight:normal;font-size:9px;font-family:Helvetica;-inkscape-font-specification:Helvetica;writing-mode:lr-tb;fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:none"
+         id="text25776"><tspan
+           x="0 5.0040002 7.506"
+           y="0"
+           sodipodi:role="line"
+           id="tspan25774"
+           style="font-size:12px">0.5</tspan></text>
+    </g>
+    <g
+       id="g25778"
+       transform="matrix(0.35277777,0,0,-0.35277777,1.9654785,155.57499)" />
+    <g
+       id="g25780"
+       transform="matrix(0.35277777,0,0,-0.35277777,1.9654785,155.57499)"
+       inkscape:export-xdpi="300"
+       inkscape:export-ydpi="300">
+      <path
+         d="m 33.24,154.01 h 2.74"
+         style="fill:none;stroke:#000000;stroke-width:1.07;stroke-linecap:butt;stroke-linejoin:round;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+         id="path25782" />
+      <path
+         d="m 33.24,300.72 h 2.74"
+         style="fill:none;stroke:#000000;stroke-width:1.07;stroke-linecap:butt;stroke-linejoin:round;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+         id="path25784" />
+    </g>
+    <g
+       id="g25786"
+       transform="matrix(0.35277777,0,0,-0.35277777,1.9654785,155.57499)" />
+    <g
+       id="g25788"
+       transform="matrix(0.35277777,0,0,-0.35277777,1.9654785,155.57499)" />
+    <g
+       id="g25790"
+       transform="matrix(0.35277777,0,0,-0.35277777,1.9654785,155.57499)" />
+    <g
+       id="g25792"
+       transform="matrix(0.35277777,0,0,-0.35277777,1.9654785,155.57499)" />
+    <g
+       id="g25794"
+       transform="matrix(0.35277777,0,0,-0.35277777,1.9654785,155.57499)" />
+    <g
+       id="g25796"
+       transform="matrix(0.35277777,0,0,-0.35277777,1.9654785,155.57499)" />
+    <g
+       id="g25798"
+       transform="matrix(0.35277777,0,0,-0.35277777,1.9654785,155.57499)" />
+    <g
+       id="g25800"
+       transform="matrix(0.35277777,0,0,-0.35277777,1.9654785,155.57499)" />
+    <g
+       id="g25802"
+       transform="matrix(0.35277777,0,0,-0.35277777,1.9654785,155.57499)"
+       inkscape:export-xdpi="300"
+       inkscape:export-ydpi="300">
+      <path
+         d="M 35.98,31.91 H 570.52"
+         style="fill:none;stroke:#000000;stroke-width:1.07;stroke-linecap:square;stroke-linejoin:round;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+         id="path25804" />
+    </g>
+    <g
+       id="g25806"
+       transform="matrix(0.35277777,0,0,-0.35277777,1.9654785,155.57499)"
+       inkscape:export-xdpi="300"
+       inkscape:export-ydpi="300">
+      <path
+         d="m 54.63,29.17 v 2.74"
+         style="fill:none;stroke:#000000;stroke-width:1.07;stroke-linecap:butt;stroke-linejoin:round;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+         id="path25808" />
+      <path
+         d="m 162.72,29.17 v 2.74"
+         style="fill:none;stroke:#000000;stroke-width:1.07;stroke-linecap:butt;stroke-linejoin:round;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+         id="path25810" />
+      <path
+         d="m 270.81,29.17 v 2.74"
+         style="fill:none;stroke:#000000;stroke-width:1.07;stroke-linecap:butt;stroke-linejoin:round;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+         id="path25812" />
+      <path
+         d="m 378.91,29.17 v 2.74"
+         style="fill:none;stroke:#000000;stroke-width:1.07;stroke-linecap:butt;stroke-linejoin:round;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+         id="path25814" />
+      <path
+         d="m 487,29.17 v 2.74"
+         style="fill:none;stroke:#000000;stroke-width:1.07;stroke-linecap:butt;stroke-linejoin:round;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+         id="path25816" />
+    </g>
+    <g
+       id="g25818"
+       transform="matrix(0.35277777,0,0,-0.35277777,1.9654785,155.57499)" />
+    <g
+       id="g25820"
+       transform="matrix(0.35277777,0,0,-0.35277777,1.9654785,155.57499)"
+       inkscape:export-xdpi="300"
+       inkscape:export-ydpi="300">
+      <text
+         transform="matrix(1,0,0,-1,45.75,20.52)"
+         style="font-variant:normal;font-weight:normal;font-size:9px;font-family:Helvetica;-inkscape-font-specification:Helvetica;writing-mode:lr-tb;fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:none"
+         id="text25824"><tspan
+           x="0 5.256 10.26 12.762"
+           y="0"
+           sodipodi:role="line"
+           id="tspan25822"
+           style="font-size:12px">−1.0</tspan></text>
+      <text
+         transform="matrix(1,0,0,-1,153.84,20.52)"
+         style="font-variant:normal;font-weight:normal;font-size:9px;font-family:Helvetica;-inkscape-font-specification:Helvetica;writing-mode:lr-tb;fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:none"
+         id="text25828"><tspan
+           x="0 5.256 10.26 12.762"
+           y="0"
+           sodipodi:role="line"
+           id="tspan25826"
+           style="font-size:12px">−0.5</tspan></text>
+      <text
+         transform="matrix(1,0,0,-1,264.56,20.52)"
+         style="font-variant:normal;font-weight:normal;font-size:9px;font-family:Helvetica;-inkscape-font-specification:Helvetica;writing-mode:lr-tb;fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:none"
+         id="text25832"><tspan
+           x="0 5.0040002 7.506"
+           y="0"
+           sodipodi:role="line"
+           id="tspan25830"
+           style="font-size:12px">0.0</tspan></text>
+      <text
+         transform="matrix(1,0,0,-1,372.65,20.52)"
+         style="font-variant:normal;font-weight:normal;font-size:12.00000026px;font-family:Helvetica;-inkscape-font-specification:Helvetica;writing-mode:lr-tb;fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:none;"
+         id="text25836"><tspan
+           x="0 5.0040002 7.506"
+           y="0"
+           sodipodi:role="line"
+           id="tspan25834">0.5</tspan></text>
+      <text
+         transform="matrix(1,0,0,-1,480.74,20.52)"
+         style="font-variant:normal;font-weight:normal;font-size:9px;font-family:Helvetica;-inkscape-font-specification:Helvetica;writing-mode:lr-tb;fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:none"
+         id="text25840"><tspan
+           x="0 5.0040002 7.506"
+           y="0"
+           sodipodi:role="line"
+           id="tspan25838"
+           style="font-size:12px">1.0</tspan></text>
+    </g>
+    <g
+       id="g25842"
+       transform="matrix(0.35277777,0,0,-0.35277777,1.9654785,155.57499)" />
+    <g
+       id="g25844"
+       transform="matrix(0.35277777,0,0,-0.35277777,1.9654785,155.57499)" />
+    <g
+       id="g25846"
+       transform="matrix(0.35277777,0,0,-0.35277777,1.9654785,155.57499)" />
+    <g
+       id="g25848"
+       transform="matrix(0.35277777,0,0,-0.35277777,1.9654785,155.57499)" />
+    <g
+       id="g25850"
+       transform="matrix(0.35277777,0,0,-0.35277777,1.9654785,155.57499)" />
+    <g
+       id="g25852"
+       transform="matrix(0.35277777,0,0,-0.35277777,1.9654785,155.57499)" />
+    <g
+       id="g25854"
+       transform="matrix(0.35277777,0,0,-0.35277777,1.9654785,155.57499)" />
+    <g
+       id="g25856"
+       transform="matrix(0.35277777,0,0,-0.35277777,1.9654785,155.57499)" />
+    <g
+       id="g25858"
+       transform="matrix(0.35277777,0,0,-0.35277777,1.9654785,155.57499)"
+       inkscape:export-xdpi="300"
+       inkscape:export-ydpi="300">
+      <text
+         transform="matrix(1,0,0,-1,275.35,7.9)"
+         style="font-variant:normal;font-weight:normal;font-size:11px;font-family:Helvetica;-inkscape-font-specification:Helvetica;writing-mode:lr-tb;fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:none"
+         id="text25862"><tspan
+           x="0 7.9419999 15.444 22.781 25.839001 33.175999 38.675999 41.118 46.618 49.675999"
+           y="0"
+           sodipodi:role="line"
+           id="tspan25860">RDA Axis 1</tspan></text>
+    </g>
+    <g
+       id="g25864"
+       transform="matrix(0.35277777,0,0,-0.35277777,1.9654785,155.57499)" />
+    <g
+       id="g25866"
+       transform="matrix(0.35277777,0,0,-0.35277777,1.9654785,155.57499)"
+       inkscape:export-xdpi="300"
+       inkscape:export-ydpi="300">
+      <text
+         transform="matrix(0,1,1,0,13.38,201.32)"
+         style="font-variant:normal;font-weight:normal;font-size:11px;font-family:Helvetica;-inkscape-font-specification:Helvetica;writing-mode:lr-tb;fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:none"
+         id="text25870"><tspan
+           x="0 7.9419999 15.444 22.781 25.839001 33.175999 38.675999 41.118 46.618 49.675999"
+           y="0"
+           sodipodi:role="line"
+           id="tspan25868">RDA Axis 2</tspan></text>
+    </g>
+    <g
+       id="g25872"
+       transform="matrix(0.35277777,0,0,-0.35277777,1.9654785,155.57499)" />
+    <g
+       id="g25874"
+       transform="matrix(0.35277777,0,0,-0.35277777,1.9654785,155.57499)" />
+    <g
+       id="g25876"
+       transform="matrix(0.35277777,0,0,-0.35277777,1.9654785,155.57499)" />
+    <g
+       id="g25878"
+       transform="matrix(0.35277777,0,0,-0.35277777,1.9654785,155.57499)" />
+    <g
+       id="g25880"
+       transform="matrix(0.35277777,0,0,-0.35277777,1.9654785,155.57499)" />
+    <g
+       id="g25882"
+       transform="matrix(0.35277777,0,0,-0.35277777,1.9654785,155.57499)" />
+    <g
+       id="g25884"
+       transform="matrix(0.35277777,0,0,-0.35277777,1.9654785,155.57499)" />
+    <g
+       id="g25886"
+       transform="matrix(0.35277777,0,0,-0.35277777,1.9654785,155.57499)" />
+    <g
+       id="g25888"
+       transform="matrix(0.35277777,0,0,-0.35277777,1.9654785,155.57499)" />
+    <g
+       id="g25890"
+       transform="matrix(0.35277777,0,0,-0.35277777,1.9654785,155.57499)" />
+    <g
+       id="g25892"
+       transform="matrix(0.35277777,0,0,-0.35277777,1.9654785,155.57499)" />
+    <g
+       id="g25894"
+       transform="matrix(0.35277777,0,0,-0.35277777,1.9654785,155.57499)" />
+    <g
+       id="g25896"
+       transform="matrix(0.35277777,0,0,-0.35277777,1.9654785,155.57499)" />
+    <g
+       id="g25898"
+       transform="matrix(0.35277777,0,0,-0.35277777,1.9654785,155.57499)" />
+    <g
+       id="g25900"
+       transform="matrix(0.35277777,0,0,-0.35277777,1.9654785,155.57499)" />
+    <g
+       id="g25902"
+       transform="matrix(0.35277777,0,0,-0.35277777,1.9654785,155.57499)" />
+    <g
+       id="g25904"
+       transform="matrix(0.35277777,0,0,-0.35277777,1.9654785,155.57499)" />
+    <g
+       id="g25906"
+       transform="matrix(0.35277777,0,0,-0.35277777,1.9654785,155.57499)" />
+    <g
+       id="g25908"
+       transform="matrix(0.35277777,0,0,-0.35277777,1.9654785,155.57499)" />
+    <g
+       id="g25910"
+       transform="matrix(0.35277777,0,0,-0.35277777,1.9654785,155.57499)" />
+    <g
+       id="g23889-1-3"
+       transform="matrix(0.35277777,0,0,-0.35277777,-72.222609,367.64489)"
+       inkscape:export-xdpi="300"
+       inkscape:export-ydpi="300">
+      <text
+         transform="scale(1,-1)"
+         style="font-style:italic;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:9px;font-family:Helvetica;-inkscape-font-specification:'Helvetica, Italic';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;writing-mode:lr-tb;fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:none"
+         id="text23893-1-6"
+         x="274.50256"
+         y="-793.23999"><tspan
+           sodipodi:role="line"
+           id="tspan29206-8-0"
+           x="274.50256"
+           y="-793.23999"
+           style="font-size:12px">Epischura nevadensis</tspan></text>
+    </g>
+    <text
+       style="font-variant:normal;font-weight:bold;font-size:8.11389px;font-family:Helvetica;-inkscape-font-specification:Helvetica-Bold;writing-mode:lr-tb;fill:#1a1a1a;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:0.352778"
+       id="text25726"
+       x="15.426024"
+       y="100.55515"
+       inkscape:export-xdpi="300"
+       inkscape:export-ydpi="300"><tspan
+         x="15.426024 19.896778 24.408102 31.621347 36.57893 41.090256 44.246555 48.757877 51.459805 56.417389 59.573692"
+         y="100.55515"
+         sodipodi:role="line"
+         id="tspan25724"
+         style="stroke-width:0.352778">Temperature</tspan></text>
+    <g
+       id="g23841-8"
+       transform="matrix(0.35277777,0,0,-0.35277777,-53.051616,422.77548)"
+       inkscape:export-xdpi="300"
+       inkscape:export-ydpi="300">
+      <text
+         transform="matrix(1,0,0,-1,265.79,896.92)"
+         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:9px;font-family:Helvetica;-inkscape-font-specification:'Helvetica, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;writing-mode:lr-tb;fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:none"
+         id="text23845-2"><tspan
+           id="tspan29198-1"
+           style="font-style:italic;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:12px;font-family:Helvetica;-inkscape-font-specification:'Helvetica, Italic';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal"
+           x="0"
+           y="0"
+           sodipodi:role="line">B. longirostris</tspan></text>
+    </g>
+    <g
+       id="g23881-1"
+       transform="matrix(0.35277777,0,0,-0.35277777,-15.361325,345.66648)"
+       inkscape:export-xdpi="300"
+       inkscape:export-ydpi="300">
+      <text
+         transform="matrix(1,0,0,-1,198.36232,811.65642)"
+         style="font-style:italic;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:9px;font-family:Helvetica;-inkscape-font-specification:'Helvetica, Italic';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;writing-mode:lr-tb;white-space:pre;inline-size:0;fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:none"
+         id="text23885-7"><tspan
+           id="tspan29204-6"
+           x="0"
+           y="0"><tspan
+             style="font-size:12px"
+             id="tspan26428">Leptodiaptomus tyrrelli</tspan></tspan></text>
+    </g>
+    <g
+       id="g23865-0"
+       transform="matrix(0.35277777,0,0,-0.35277777,76.485895,396.50908)"
+       inkscape:export-xdpi="300"
+       inkscape:export-ydpi="300">
+      <text
+         transform="scale(1,-1)"
+         style="font-style:italic;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:9px;font-family:Helvetica;-inkscape-font-specification:'Helvetica, Italic';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;writing-mode:lr-tb;fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:none"
+         id="text23869-2"
+         x="273.36615"
+         y="-854.92902"><tspan
+           sodipodi:role="line"
+           id="tspan29200-6"
+           x="273.36615"
+           y="-854.92902"
+           style="font-size:12px">Cyclopoida sp.</tspan></text>
+    </g>
+    <g
+       id="g25501-6"
+       transform="matrix(0.35277777,0,0,-0.35277777,-55.632764,364.89605)"
+       inkscape:export-xdpi="300"
+       inkscape:export-ydpi="300">
+      <text
+         transform="matrix(1,0,0,-1,445.79,741.4)"
+         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:9px;font-family:Helvetica;-inkscape-font-specification:'Helvetica, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;writing-mode:lr-tb;fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:none"
+         id="text25505"><tspan
+           sodipodi:role="line"
+           id="tspan46012"
+           style="font-style:italic;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:12px;font-family:Helvetica;-inkscape-font-specification:'Helvetica Italic'"
+           x="0"
+           y="0">Keratella cochlearis</tspan></text>
+    </g>
+    <g
+       id="g25525"
+       transform="matrix(0.35277777,0,0,-0.35277777,-54.401285,343.85308)"
+       inkscape:export-xdpi="300"
+       inkscape:export-ydpi="300">
+      <text
+         transform="scale(1,-1)"
+         style="font-style:italic;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:12px;font-family:Helvetica;-inkscape-font-specification:'Helvetica Italic';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;writing-mode:lr-tb;fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:none"
+         id="text25529"
+         x="445.79001"
+         y="-670.06"><tspan
+           sodipodi:role="line"
+           id="tspan46016"
+           x="445.79001"
+           y="-670.06"
+           style="font-size:12px">Synchaeta kitina</tspan></text>
+    </g>
+    <g
+       id="g25485"
+       transform="matrix(0.35277777,0,0,-0.35277777,-57.640084,389.00536)"
+       inkscape:export-xdpi="300"
+       inkscape:export-ydpi="300">
+      <text
+         transform="matrix(1,0,0,-1,445.79,775.96)"
+         style="font-variant:normal;font-weight:normal;font-size:9px;font-family:Helvetica;-inkscape-font-specification:Helvetica;writing-mode:lr-tb;fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:none"
+         id="text25489"><tspan
+           sodipodi:role="line"
+           id="tspan26520"
+           style="font-style:italic;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:12px;font-family:Helvetica;-inkscape-font-specification:'Helvetica Italic'"
+           x="0"
+           y="0">Conochilus unicornis</tspan></text>
+    </g>
+    <g
+       id="g23929-3"
+       transform="matrix(0.35277777,0,0,-0.35277777,7.4492339,372.29972)"
+       inkscape:export-xdpi="300"
+       inkscape:export-ydpi="300">
+      <text
+         transform="matrix(1,0,0,-1,265.79,706.84)"
+         style="font-style:italic;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:9px;font-family:Helvetica;-inkscape-font-specification:'Helvetica, Italic';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;writing-mode:lr-tb;fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:none"
+         id="text23933-2"><tspan
+           sodipodi:role="line"
+           id="tspan29216-7"
+           x="0"
+           y="0"
+           style="font-size:12px">P. dolichoptera</tspan></text>
+    </g>
+    <g
+       id="g23905-6"
+       transform="matrix(0.35277777,0,0,-0.35277777,-21.211616,403.6744)"
+       inkscape:export-xdpi="300"
+       inkscape:export-ydpi="300">
+      <text
+         transform="matrix(1,0,0,-1,265.79,758.68)"
+         style="font-style:italic;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:9px;font-family:Helvetica;-inkscape-font-specification:'Helvetica, Italic';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;writing-mode:lr-tb;fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:none"
+         id="text23909-0"><tspan
+           sodipodi:role="line"
+           id="tspan29210-0"
+           x="0"
+           y="0"
+           style="font-size:12px">Kellicottia longispina</tspan></text>
+    </g>
+    <g
+       id="g25509-7-0"
+       transform="matrix(0.35277777,0,0,-0.35277777,-85.822786,374.16805)"
+       inkscape:export-xdpi="300"
+       inkscape:export-ydpi="300">
+      <text
+         transform="scale(1,-1)"
+         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:12px;font-family:Helvetica;-inkscape-font-specification:'Helvetica, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;writing-mode:lr-tb;fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:none"
+         id="text25513-4"
+         x="426.09201"
+         y="-722.98358"><tspan
+           sodipodi:role="line"
+           id="tspan46014-8"
+           style="font-style:italic;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:12px;font-family:Helvetica;-inkscape-font-specification:'Helvetica Italic'"
+           x="426.09201"
+           y="-722.98358">Keratella hiemalis</tspan></text>
+    </g>
+    <g
+       id="g23897-1"
+       transform="matrix(0.35277777,0,0,-0.35277777,-27.024425,383.84525)"
+       inkscape:export-xdpi="300"
+       inkscape:export-ydpi="300">
+      <text
+         transform="scale(1,-1)"
+         style="font-style:italic;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:9px;font-family:Helvetica;-inkscape-font-specification:'Helvetica, Italic';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;writing-mode:lr-tb;fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:none"
+         id="text23901-3"
+         x="238.51588"
+         y="-775.58118"><tspan
+           sodipodi:role="line"
+           id="tspan29208-8"
+           x="238.51588"
+           y="-775.58118"
+           style="font-size:12px">Holopedium glacilis</tspan></text>
+    </g>
+    <g
+       id="g25469"
+       transform="matrix(0.35277777,0,0,-0.35277777,-84.805294,382.29351)"
+       inkscape:export-xdpi="300"
+       inkscape:export-ydpi="300">
+      <text
+         transform="scale(1,-1)"
+         style="font-variant:normal;font-weight:normal;font-size:9px;font-family:Helvetica;-inkscape-font-specification:Helvetica;writing-mode:lr-tb;fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:none"
+         id="text25473"
+         x="440.10788"
+         y="-807.86835"><tspan
+           sodipodi:role="line"
+           id="tspan26658"
+           style="font-style:italic;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:12px;font-family:Helvetica;-inkscape-font-specification:'Helvetica Italic'"
+           x="440.10788"
+           y="-807.86835">Daphnia spp.</tspan></text>
+    </g>
+    <g
+       id="g25461"
+       transform="matrix(0.35277777,0,0,-0.35277777,-57.566357,390.27944)"
+       inkscape:export-xdpi="300"
+       inkscape:export-ydpi="300">
+      <text
+         transform="scale(1,-1)"
+         style="font-variant:normal;font-weight:normal;font-size:9px;font-family:Helvetica;-inkscape-font-specification:Helvetica;writing-mode:lr-tb;fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:none"
+         id="text25465"
+         x="455.26019"
+         y="-828.55762"><tspan
+           sodipodi:role="line"
+           id="tspan26690"
+           x="455.26019"
+           y="-828.55762"><tspan
+   style="font-style:italic;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:12px;font-family:Helvetica;-inkscape-font-specification:'Helvetica Italic'"
+   id="tspan26692">Chydoridae sp</tspan>.</tspan></text>
+    </g>
+  </g>
+</svg>

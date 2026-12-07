@@ -1,0 +1,38 @@
+file,column,description,unit_or_values
+physical_database.csv,Depth,Sampling depth,m
+physical_database.csv,Site,Habitat or site class,EB; Littoral; Pelagic
+physical_database.csv,Season,Sampling season,Spring; Summer; Fall; Winter
+physical_database.csv,Temperature,Water temperature,degrees C
+physical_database.csv,Chla,Chlorophyll-a concentration,µg L-1
+physical_database.csv,DO,Dissolved oxygen concentration,mg L-1
+physical_database_selected_depth.csv,Location,Sampling location,site name
+physical_database_selected_depth.csv,Season,Sampling season,Spring; Summer; Fall; Winter
+physical_database_selected_depth.csv,Environment,Habitat class,EB; Littoral; Pelagic
+physical_database_selected_depth.csv,Depth,Representative sampling depth,m
+physical_database_selected_depth.csv,Temperature,Water temperature,degrees C
+physical_database_selected_depth.csv,Chl a,Chlorophyll-a concentration,µg L-1
+physical_database_selected_depth.csv,DO,Dissolved oxygen concentration,mg L-1
+physical_database_selected_depth.csv,Secchi,Secchi depth,m
+zooplankton_abundance.csv,Location,Sampling location,site name
+zooplankton_abundance.csv,Lat,Latitude,decimal degrees
+zooplankton_abundance.csv,Lon,Longitude,decimal degrees
+zooplankton_abundance.csv,Time,Sampling time,Day; Night
+zooplankton_abundance.csv,Environment,Habitat class,EB; Littoral; Pelagic
+zooplankton_abundance.csv,InitialDepth,Sample depth interval,m
+zooplankton_abundance.csv,Depth,Representative sample depth,m
+zooplankton_abundance.csv,Season,Sampling season,Spring; Summer; Fall; Winter
+zooplankton_abundance.csv,Stage,Life-stage subset,Adults
+zooplankton_abundance.csv,Order,Taxonomic order,Cladocera; Copepoda; Rotifera
+zooplankton_abundance.csv,Species,Taxon label,text
+zooplankton_abundance.csv,Abundance,Taxon abundance,individuals per cubic meter
+zooplankton_density_epilimnion.csv,Lat,Latitude,decimal degrees
+zooplankton_density_epilimnion.csv,Lon,Longitude,decimal degrees
+zooplankton_density_epilimnion.csv,Environment,Habitat class,EB; Littoral; Pelagic
+zooplankton_density_epilimnion.csv,Location,Sampling location,site name
+zooplankton_density_epilimnion.csv,Time,Sampling time,Day; Night
+zooplankton_density_epilimnion.csv,Season,Sampling season,Spring; Summer; Fall; Winter
+zooplankton_density_epilimnion.csv,Depth,Representative sample depth,m
+zooplankton_density_epilimnion.csv,Order,Taxonomic order,Cladocera; Copepoda; Rotifera
+zooplankton_density_epilimnion.csv,Total_density,Total density for the sample,individuals per cubic meter
+zooplankton_density_epilimnion.csv,Abundance,Density attributed to the taxonomic order,individuals per cubic meter
+zooplankton_density_epilimnion.csv,prop,Order-level proportion of total density,0-1

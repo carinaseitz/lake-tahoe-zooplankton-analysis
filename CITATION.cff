@@ -1,0 +1,31 @@
+cff-version: 1.2.0
+message: "If you use this repository, please cite the archived release."
+title: "Beyond vertical migration: seasonal, spatial, and diel heterogeneity of zooplankton communities in a deep oligotrophic lake"
+type: software
+version: 1.0.0
+date-released: 2026-09-17
+authors:
+  - family-names: Seitz
+    given-names: Carina
+  - family-names: Scordo
+    given-names: Facundo
+  - family-names: Suenaga
+    given-names: Erin
+  - family-names: Bess 
+    given-names: Zachary
+  - family-names: Carlson 
+    given-names: Emily 
+  - family-names: Senft
+    given-names: Katie  
+ - family-names: Chandra
+    given-names: Sudeep
+
+
+keywords:
+  - Zooplankton community structure
+  - horizontal and vertical diel dynamics
+  - littoral-pelagic heterogeneity
+  - environmental gradients
+ 
+license: MIT
+

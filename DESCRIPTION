@@ -1,0 +1,24 @@
+Package: LakeTahoeZooplanktonAnalysis
+Type: Project
+Title: Beyond vertical migration: seasonal, spatial, and diel heterogeneity of zooplankton communities in a deep oligotrophic lake
+
+Version: 1.0.0
+Authors@R: person("Carina", "Seitz", role = c("aut", "cre"))
+Description: Reproducible analysis of seasonal, diel, vertical, and spatial
+    patterns in adult zooplankton abundance and community composition in Lake
+    Tahoe.
+License: MIT + file LICENSE
+Encoding: UTF-8
+Depends:
+    R (>= 4.3.0)
+Imports:
+    car,
+    emmeans,
+    ggforce,
+    ggrepel,
+    lme4,
+    lmerTest,
+    scales,
+    tidyverse,
+    vegan
+
